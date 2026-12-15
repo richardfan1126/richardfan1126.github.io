@@ -7,6 +7,8 @@ toc:    true
 tags:   aws security athena duckdb
 ---
 
+![Cover Image](/assets/images/6f559129-6cd9-4451-b58b-741a1ca9ec1a.jpeg)
+
 Amazon Athena powered by DuckDB is one of my [favourite announcements at AWS re:Invent 2026](https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries){:target="_blank"}.
 
 Athena might not be loved by everyone, but it is everywhere. Every time we talk about big data, we mention S3. And every time people ask how we can query the data from S3, Athena is at the top of the list.
