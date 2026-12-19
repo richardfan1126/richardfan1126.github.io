@@ -115,6 +115,8 @@ module Jekyll
   
   # Also process pages
   Jekyll::Hooks.register :pages, :post_render do |page|
+    # Skip non-HTML output (e.g. feed.xml), the HTML parser would break it
+    next unless page.output_ext == '.html'
     # Generate a simple ID for pages based on URL
     page_id = page.url.gsub('/', '-').gsub('.html', '').gsub(/^-+|-+$/, '')
     page_id = 'index' if page_id.empty?
