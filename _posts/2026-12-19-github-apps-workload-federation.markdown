@@ -58,6 +58,8 @@ The demo scenario is that we have an API app, `payments-api`, publishing new ver
 
 The demo workflow uses a manual `workflow_dispatch` trigger. Each run pushes a commit to `payments-gitops` to update the image tag. In a real pipeline, this could run after a new application image is built.
 
+![Sketch comparing a stored deploy key with GitHub Actions OIDC workload federation for cross-repository writes](/assets/images/1b852cf8-5003-49c4-8e10-2092454c4771.jpeg)
+
 ### Before workload federation
 
 Without workload federation, we use a deploy key to grant `payments-api` write access to `payments-gitops`:
